@@ -9,7 +9,7 @@ Software developer with a bias toward **minimal, composable systems** — from l
 ## 🔬 What I'm building
 
 ### [Pangea](https://github.com/arkenidar/pangea) — a minimalist prefix-notation language
-A pure Polish-notation programming language I've been designing and implementing across multiple backends (Lua, JavaScript, Python, Java, C++). The goal: a self-describing, portable language that transpiles to C for maximum portability — including Android. Currently exploring it as a **browser-based programming orientation tool** for people curious about whether coding is for them.
+A pure Polish-notation programming language I've been designing and implementing across multiple backends (Lua, JavaScript, Python, Java, C++). The goal: a self-describing, portable language that transpiles to C for maximum portability — including Android. Currently exploring it as a **browser-based programming orientation tool** for people curious about whether coding is for them. *link* : for a good language-system i currently refer to Nim-language , with JS & PHP used also .
 
 ### [RESM / resm_aka_bbjj](https://github.com/arkenidar/resm_aka_bbjj) — a minimal computation model
 A "Raw Execution-Step Machine" — my exploration of computation theory rooted in Turing Machine and BitBitJump designs. Connects to Kolmogorov Complexity and compression research.
