@@ -8,11 +8,13 @@ Software developer with a bias toward **minimal, composable systems** — from l
 
 ## 🔬 What I'm building
 
-### [Pangea](https://github.com/arkenidar/pangea) — a minimalist prefix-notation language
-A pure Polish-notation programming language I've been designing and implementing across multiple backends (Lua, JavaScript, Python, Java, C++). The goal: a self-describing, portable language that transpiles to C for maximum portability — including Android. Currently exploring it as a **browser-based programming orientation tool** for people curious about whether coding is for them. *link* : for a good language-system i currently refer to Nim-language , with JS & PHP used also .
+### [Pangea](https://github.com/arkenidar/pangea) — a minimalist word/arity language
+A **word/arity language** — everything is a word with an arity. Now a faithful **Nim** port (one stdlib-only file), with an optional SDL binding for graphical programs, and multi-locale keywords (English, Italian, Chinese).
 
 ### [RESM / resm_aka_bbjj](https://github.com/arkenidar/resm_aka_bbjj) — a minimal computation model
-A "Raw Execution-Step Machine" — my exploration of computation theory rooted in Turing Machine and BitBitJump designs. Connects to Kolmogorov Complexity and compression research. *link* : for a very good VM i currently refer to WebAssembly aka WASM , with JS & HTML used also .
+A "Raw Execution-Step Machine" — my exploration of computation theory rooted in Turing Machine and BitBitJump designs. Connects to Kolmogorov Complexity and compression research. Related VM reference: **WebAssembly (WASM)** (with JS & HTML also used).
+
+*Currently focused on:* **`nim-gfx`** and related.
 
 ---
 
@@ -20,8 +22,8 @@ A "Raw Execution-Step Machine" — my exploration of computation theory rooted i
 
 | Layer | Technologies |
 |---|---|
-| Systems / Graphics | C, C++, SDL3, LuaJIT FFI |
-| Scripting / Languages | LuaJIT, Python, JavaScript, Bash |
+| Systems / Graphics | C, C++, Nim, SDL |
+| Scripting / Languages | Python, JavaScript, Bash |
 | Web (backend) | PHP, Node.js + Express.js, Java + Spring |
 | Web (frontend) | JavaScript (ES6+, vanilla), TypeScript, HTML5, CSS3, DHTML5, Vue.js, Alpine.js, jQuery |
 | DevOps | Debian Linux, Ubuntu, Apache, VPS administration |
@@ -32,13 +34,15 @@ A "Raw Execution-Step Machine" — my exploration of computation theory rooted i
 
 | Repo | What it is |
 |---|---|
-| [pangea](https://github.com/arkenidar/pangea) | Prefix-notation language, multi-backend |
-| [luajit-ffi-sdl3](https://github.com/arkenidar/luajit-ffi-sdl3) | LuaJIT calling SDL3 via FFI — GUI primitives from Lua |
+| [pangea](https://github.com/arkenidar/pangea) | Word/arity language, in Nim (SDL programs) |
+| [nim-gfx](https://github.com/arkenidar/nim-gfx) | Graphics facade for Nim over SDL + Cairo — WASM-ready |
+| [rememe-duo](https://github.com/arkenidar/rememe-duo) | Memory-game duel for dual-screen (PHP server + Nim client) |
+| [rememe-for-nim-gfx](https://github.com/arkenidar/rememe-for-nim-gfx) | Memory game for desktop & mobile via Nim-Gfx |
+| [copyjumpvm](https://github.com/arkenidar/copyjumpvm) | "copy+jump only" virtual machine (Python) |
+| [capp](https://github.com/arkenidar/capp) | C SDL app, cross-platform desktop + Android/Termux |
 | [php_http](https://github.com/arkenidar/php_http) | Minimal PHP MVC/API framework, zero dependencies |
 | [resm_aka_bbjj](https://github.com/arkenidar/resm_aka_bbjj) | Minimal Turing-complete computation model |
-| [ractive_examples](https://github.com/arkenidar/ractive_examples) | Vue.js vs Ractive.js — side-by-side comparison |
-| [cpp_libsdl3_graphics_cairo](https://github.com/arkenidar/cpp_libsdl3_graphics_cairo) | C++ app: Cairo graphics layer over SDL3 |
-| [graphic](https://github.com/arkenidar/graphic) | Polygon rendering with transformations in Love2D |
+| [nim_sdl](https://github.com/arkenidar/nim_sdl) | Tetris & Snake via Nim's FFI for SDL |
 
 ---
 
